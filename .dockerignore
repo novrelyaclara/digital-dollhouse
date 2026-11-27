@@ -1,0 +1,8 @@
+node_modules
+public
+data
+*.db*
+.env
+.git
+scripts/tmp
+docs/screenshots

@@ -1,0 +1,14 @@
+node_modules
+public/
+data/
+*.db
+*.db-shm
+*.db-wal
+.env
+.env.*
+!.env.example
+coverage/
+test-results/
+playwright-report/
+scripts/tmp/
+.DS_Store
